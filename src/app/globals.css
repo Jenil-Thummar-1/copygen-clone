@@ -1,0 +1,29 @@
+@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* ✅ Force light */
+html,
+body {
+  background: #ffffff !important;
+  color: #111827 !important;
+}
+
+/* ✅ Force dark */
+html.dark,
+html.dark body {
+  background: #050b1d !important;
+  color: #ffffff !important;
+}
+
+/* transition */
+body {
+  transition: background 0.25s ease, color 0.25s ease;
+  font-family: Arial, Helvetica, sans-serif;
+}
